@@ -1,0 +1,15 @@
+{
+  "name": "yashhuu0728-profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated dual-theme GitHub profile README cards for Mandala Yashwanth (@yashhuu0728).",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

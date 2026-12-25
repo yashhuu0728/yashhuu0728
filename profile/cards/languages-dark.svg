@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="216" viewBox="0 0 432 216" fill="none" role="img" aria-label="Mandala Yashwanth — Top Languages" data-theme="dark">
+  <title>Mandala Yashwanth — Top Languages</title>
+  <defs>
+    <clipPath id="lang-bar-clip-dark"><rect x="20" y="58" width="392" height="14" rx="7"/></clipPath>
+  </defs>
+  
+    <rect x="0.5" y="0.5" width="431" height="215" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="26" cy="24.5" r="5" fill="#39c5cf"/>
+    <text x="39" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">Top Languages</text>
+    <text x="412" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7681">by code bytes</text>
+    <rect x="20" y="58" width="392" height="14" rx="7" fill="#0d1117"/>
+    <g clip-path="url(#lang-bar-clip-dark)"><rect x="20.00" y="58" width="173.26" height="14" fill="#f1e05a"/><rect x="193.26" y="58" width="89.38" height="14" fill="#3572A5"/><rect x="282.64" y="58" width="51.74" height="14" fill="#e34c26"/><rect x="334.38" y="58" width="36.85" height="14" fill="#563d7c"/><rect x="371.23" y="58" width="24.70" height="14" fill="#b07219"/><rect x="395.93" y="58" width="16.07" height="14" fill="#f34b7d"/></g>
+    
+        <rect x="20" y="86" width="186" height="28" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+        <circle cx="34" cy="100" r="4.5" fill="#f1e05a"/>
+        <text x="46" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#f0f6fc">JavaScript</text>
+        <text x="196" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8b949e">44.2%</text>
+      
+        <rect x="216" y="86" width="186" height="28" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+        <circle cx="230" cy="100" r="4.5" fill="#3572A5"/>
+        <text x="242" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#f0f6fc">Python</text>
+        <text x="392" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8b949e">22.8%</text>
+      
+        <rect x="20" y="120" width="186" height="28" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+        <circle cx="34" cy="134" r="4.5" fill="#e34c26"/>
+        <text x="46" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#f0f6fc">HTML</text>
+        <text x="196" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8b949e">13.2%</text>
+      
+        <rect x="216" y="120" width="186" height="28" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+        <circle cx="230" cy="134" r="4.5" fill="#563d7c"/>
+        <text x="242" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#f0f6fc">CSS</text>
+        <text x="392" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8b949e">9.4%</text>
+      
+        <rect x="20" y="154" width="186" height="28" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+        <circle cx="34" cy="168" r="4.5" fill="#b07219"/>
+        <text x="46" y="172" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#f0f6fc">Java</text>
+        <text x="196" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8b949e">6.3%</text>
+      
+        <rect x="216" y="154" width="186" height="28" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+        <circle cx="230" cy="168" r="4.5" fill="#f34b7d"/>
+        <text x="242" y="172" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#f0f6fc">C++</text>
+        <text x="392" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#8b949e">4.1%</text>
+      
+  
+</svg>

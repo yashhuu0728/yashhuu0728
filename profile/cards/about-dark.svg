@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" fill="none" role="img" aria-label="About Mandala Yashwanth" data-theme="dark">
+  <title>About Mandala Yashwanth</title>
+  <defs>
+    
+  </defs>
+  
+    <rect x="0.5" y="0.5" width="879" height="167" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="879" height="38" rx="12" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+    <rect x="1" y="26" width="878" height="13" fill="#1c2128"/>
+    <line x1="1" y1="38.5" x2="879" y2="38.5" stroke="#21262d" stroke-width="1"/>
+    <g transform="translate(18, 12) scale(0.8750)"><path d="M2.6 4.2l3.6 3.8-3.6 3.8M8 12h5.4" fill="none" stroke="#58a6ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="39" y="23.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#f0f6fc">about.md</text>
+    <text x="858" y="23.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6e7681">$ whoami</text>
+    <text x="28" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#8b949e">19-year-old CS undergrad focused on web security hardening, ethical penetration testing,</text><text x="28" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#8b949e">Linux/Kali workflows, AI-assisted development, and building interactive full-stack web apps.</text>
+    
+        <rect x="28" y="120" width="161" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+        <circle cx="40" cy="133" r="2.8" fill="#39c5cf"/>
+        <text x="49" y="137" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#f0f6fc">Web Security Hardening</text>
+      
+        <rect x="199" y="120" width="134" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+        <circle cx="211" cy="133" r="2.8" fill="#39c5cf"/>
+        <text x="220" y="137" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#f0f6fc">Ethical Pentesting</text>
+      
+        <rect x="343" y="120" width="154" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+        <circle cx="355" cy="133" r="2.8" fill="#39c5cf"/>
+        <text x="364" y="137" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#f0f6fc">Linux / Kali Workflows</text>
+      
+        <rect x="507" y="120" width="193" height="26" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+        <circle cx="519" cy="133" r="2.8" fill="#39c5cf"/>
+        <text x="528" y="137" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#f0f6fc">AI-Assisted Dev &amp; Full-Stack</text>
+      
+  
+</svg>

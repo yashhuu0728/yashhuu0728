@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="52" viewBox="0 0 880 52" fill="none" role="img" aria-label="Mandala Yashwanth — Featured Projects" data-theme="light">
+  <title>Mandala Yashwanth — Featured Projects</title>
+  <defs>
+    
+  </defs>
+  
+    <rect x="0.5" y="0.5" width="879" height="51" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="16" y="15" width="4" height="22" rx="2" fill="#0969da"/>
+    <text x="30" y="31" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="0.8" fill="#1f2328">FEATURED PROJECTS</text>
+    <text x="860" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6e7781">4 selected builds</text>
+  
+</svg>

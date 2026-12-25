@@ -1,0 +1,147 @@
+{
+  "name": "Mandala Yashwanth",
+  "username": "yashhuu0728",
+  "initials": "MY",
+  "role": "CSE Student @ SVCET | Cybersecurity & Full-Stack Developer",
+  "status": "Open to Collaborate",
+  "location": "India",
+  "avatarBasename": "yashhuu0728",
+  "about": "19-year-old CS undergrad focused on web security hardening, ethical penetration testing, Linux/Kali workflows, AI-assisted development, and building interactive full-stack web apps.",
+  "focusAreas": [
+    "Web Security Hardening",
+    "Ethical Pentesting",
+    "Linux / Kali Workflows",
+    "AI-Assisted Dev & Full-Stack"
+  ],
+  "theme": {
+    "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "monoFamily": "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace",
+    "dark": {
+      "bg": "#0d1117",
+      "surface": "#161b22",
+      "surfaceAlt": "#1c2128",
+      "border": "#30363d",
+      "borderSubtle": "#21262d",
+      "text": "#f0f6fc",
+      "textSecondary": "#8b949e",
+      "textMuted": "#6e7681",
+      "accent": "#58a6ff",
+      "accentAlt": "#39c5cf",
+      "accentSoft": "rgba(88, 166, 255, 0.12)",
+      "accentBorder": "rgba(88, 166, 255, 0.35)",
+      "success": "#3fb950",
+      "successSoft": "rgba(63, 185, 80, 0.12)",
+      "warning": "#d29922",
+      "purple": "#bc8cff",
+      "heat": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
+      "grid": "#21262d",
+      "avatarGradStart": "#1f6feb",
+      "avatarGradEnd": "#39c5cf"
+    },
+    "light": {
+      "bg": "#ffffff",
+      "surface": "#f6f8fa",
+      "surfaceAlt": "#eef2f6",
+      "border": "#d0d7de",
+      "borderSubtle": "#e6ebf1",
+      "text": "#1f2328",
+      "textSecondary": "#57606a",
+      "textMuted": "#6e7781",
+      "accent": "#0969da",
+      "accentAlt": "#0a7d8c",
+      "accentSoft": "rgba(9, 105, 218, 0.08)",
+      "accentBorder": "rgba(9, 105, 218, 0.28)",
+      "success": "#1a7f37",
+      "successSoft": "rgba(26, 127, 55, 0.09)",
+      "warning": "#9a6700",
+      "purple": "#8250df",
+      "heat": ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
+      "grid": "#e6ebf1",
+      "avatarGradStart": "#0969da",
+      "avatarGradEnd": "#0a7d8c"
+    }
+  },
+  "stack": [
+    {
+      "category": "Languages",
+      "accentKey": "accent",
+      "items": ["Python", "Java", "C", "C++", "JavaScript", "HTML", "CSS"]
+    },
+    {
+      "category": "Security & OS",
+      "accentKey": "success",
+      "items": ["Kali Linux", "Linux CLI", "Networking", "Web Security (XSS, CORS, Rate Limiting, IAM)"]
+    },
+    {
+      "category": "Frameworks & Tools",
+      "accentKey": "purple",
+      "items": ["React", "Vite", "Firebase", "Git", "GitHub", "Vercel", "Windows CLI"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "stdcodeway",
+      "description": "Interactive multi-language coding platform & visual execution playground (React, Vite, Firebase).",
+      "url": "https://github.com/yashhuu0728/stdcodeway",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["React", "Vite", "Firebase"],
+      "badge": "Live"
+    },
+    {
+      "name": "Apex",
+      "description": "Voice-activated desktop AI assistant supporting English, Hindi, and Telugu commands.",
+      "url": "https://github.com/yashhuu0728?tab=repositories",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["AI", "Voice", "Multilingual"],
+      "badge": "Desktop"
+    },
+    {
+      "name": "VoiceAuth-V2-Mobile",
+      "description": "Full-stack voice authentication application with biometric verification workflows.",
+      "url": "https://github.com/yashhuu0728?tab=repositories",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["Security", "Voice Auth", "Mobile"],
+      "badge": "Security"
+    },
+    {
+      "name": "Campus Event Hub",
+      "description": "Web platform concept built to complement campus student and faculty portals.",
+      "url": "https://github.com/yashhuu0728?tab=repositories",
+      "language": "HTML / CSS",
+      "languageColor": "#e34c26",
+      "tags": ["Web App", "Campus", "Portal"],
+      "badge": "Concept"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@yashhuu0728",
+      "url": "https://github.com/yashhuu0728",
+      "icon": "github"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "stdcodeway.vercel.app",
+      "url": "https://stdcodeway.vercel.app",
+      "icon": "globe"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "[add LinkedIn URL]",
+      "url": "https://github.com/yashhuu0728",
+      "icon": "linkedin",
+      "placeholder": true
+    },
+    {
+      "label": "Contact",
+      "handle": "[add email or X]",
+      "url": "https://github.com/yashhuu0728",
+      "icon": "mail",
+      "placeholder": true
+    }
+  ]
+}
