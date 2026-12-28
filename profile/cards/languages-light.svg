@@ -9,17 +9,17 @@
     <text x="39" y="29" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Top Languages</text>
     <text x="412" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6e7781">by code bytes</text>
     <rect x="20" y="58" width="392" height="14" rx="7" fill="#ffffff"/>
-    <g clip-path="url(#lang-bar-clip-light)"><rect x="20.00" y="58" width="386.90" height="14" fill="#f1e05a"/><rect x="406.90" y="58" width="4.31" height="14" fill="#663399"/><rect x="411.22" y="58" width="1.00" height="14" fill="#e34c26"/></g>
+    <g clip-path="url(#lang-bar-clip-light)"><rect x="20.00" y="58" width="386.12" height="14" fill="#f1e05a"/><rect x="406.12" y="58" width="5.49" height="14" fill="#663399"/><rect x="411.61" y="58" width="1.00" height="14" fill="#e34c26"/></g>
     
         <rect x="20" y="86" width="186" height="28" rx="6" fill="#ffffff" stroke="#e6ebf1" stroke-width="1"/>
         <circle cx="34" cy="100" r="4.5" fill="#f1e05a"/>
         <text x="46" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#1f2328">JavaScript</text>
-        <text x="196" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#57606a">98.7%</text>
+        <text x="196" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#57606a">98.5%</text>
       
         <rect x="216" y="86" width="186" height="28" rx="6" fill="#ffffff" stroke="#e6ebf1" stroke-width="1"/>
         <circle cx="230" cy="100" r="4.5" fill="#663399"/>
         <text x="242" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#1f2328">CSS</text>
-        <text x="392" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#57606a">1.1%</text>
+        <text x="392" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#57606a">1.4%</text>
       
         <rect x="20" y="120" width="186" height="28" rx="6" fill="#ffffff" stroke="#e6ebf1" stroke-width="1"/>
         <circle cx="34" cy="134" r="4.5" fill="#e34c26"/>
